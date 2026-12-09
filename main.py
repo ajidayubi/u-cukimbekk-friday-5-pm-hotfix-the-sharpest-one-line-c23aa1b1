@@ -1,13 +1,13 @@
 """Write a Friday 5 PM hotfix commit subject to /output/entry.txt.
 
-The subject follows commit convention, names the breakage in hard
-words (payments were charging more than once), states that it is
-fixed, and lets the hour supply the wit: Friday can stand down.
+The subject follows commit convention and names the breakage in
+hard words: payments were charging twice, now they charge once.
+The wit comes from the hour itself, so Friday can stand down.
 """
 
 import os
 
-LINE = "fix: payments charge once again; Friday can stand down"
+LINE = "fix: payments charge once, not twice; Friday can stand down"
 MAX_CHARS = 100
 
 
